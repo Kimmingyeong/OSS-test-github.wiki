@@ -1,3 +1,3 @@
 Welcome to the OSS-test-github wiki!
 
-[201421278]-mingyeon kim
+[201421278]-mingyeong kim
